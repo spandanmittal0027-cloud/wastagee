@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --green: #2d6a4f;
+  --green-light: #52b788;
+  --green-pale: #d8f3dc;
+  --amber: #b5451b;
+  --amber-light: #e76f51;
+  --amber-pale: #fde8e0;
+  --teal: #1b4965;
+  --teal-light: #5fa8d3;
+  --teal-pale: #cae9ff;
+  --surface: #ffffff;
+  --bg: #f5f3ee;
+  --border: #e8e4dc;
+  --text: #1a1a1a;
+  --text-muted: #6b6860;
+  --text-hint: #a0998e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.font-serif { font-family: 'DM Serif Display', serif; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1cdc5; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #b5b0a8; }
+
+/* Input focus ring */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--green) !important;
+  box-shadow: 0 0 0 3px rgba(45,106,79,0.1);
+}
+
+/* Chart.js canvas */
+canvas { max-width: 100%; }
